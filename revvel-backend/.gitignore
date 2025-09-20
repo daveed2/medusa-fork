@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+*.log
+uploads/
+.cache/
+.medusa/
+build/
+yarn.lock
+package-lock.json

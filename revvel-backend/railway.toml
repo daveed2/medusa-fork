@@ -1,0 +1,14 @@
+[build]
+builder = "nixpacks"
+
+[deploy]
+startCommand = "npm run start"
+
+[[services]]
+name = "medusa"
+internalPort = 9000
+healthcheckPath = "/health"
+
+[services.medusa.envs]
+NODE_ENV = "production"
+MEDUSA_ADMIN_ONBOARDING_TYPE = "default"
